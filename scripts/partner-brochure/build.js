@@ -27,8 +27,10 @@ const MIN_H = DISPOSAL_HOURS[0];
 
 
 // Tarifs partenaires Paris & Île-de-France transmis par Amani (oct. 2026).
-const SPRINTER15 = { airport: 450, city: 410 };
-const SPRINTER19 = { airport: 450, city: 410 }; // même prix que le 15 places (confirmé par Amani)
+// Sprinter et Tourismo : transferts alignés sur les prix publics du site (nov. 2026),
+// jamais au-dessus ; mise à disposition et kilomètre restent au tarif partenaire.
+const SPRINTER15 = { airport: 400, city: 200 };
+const SPRINTER19 = { airport: 400, city: 200 }; // même prix que le 15 places (confirmé par Amani)
 const VAT = process.env.VAT || 'TTC'; // 'TTC' ou 'HT' : tarifs partenaires TTC pour l'instant
 
 const NM = (en, fr, de, es) => ({ en, fr, de: de || en, es: es || en });
@@ -44,10 +46,10 @@ const PARTNER = [
   { name: NM('Range Rover', 'Range Rover'), img: '/vehicles/range-rover.png', pax: 4, bags: 3, airport: 350, city: 250, hourly: 150, km: 5 },
   { name: NM('Mercedes G-Class', 'Mercedes Classe G', 'Mercedes G-Klasse', 'Mercedes Clase G'), img: '/vehicles/mercedes-classe-g.png', pax: 4, bags: 3, airport: 350, city: 250, hourly: 150, km: 5 },
   { name: NM('Mercedes-Maybach S-Class', 'Mercedes-Maybach Classe S', 'Mercedes-Maybach S-Klasse', 'Mercedes-Maybach Clase S'), img: '/vehicles/mercedes-classe-s-maybach.png', pax: 3, bags: 2, airport: 450, city: 250, hourly: 250, km: 8 },
-  { name: NM('Mercedes Sprinter VIP 8 seats', 'Mercedes Sprinter VIP 8 places', 'Mercedes Sprinter VIP 8 Plätze', 'Mercedes Sprinter VIP 8 plazas'), img: '/vehicles/mercedes-sprinter.png', pax: 8, bags: 8, airport: 450, city: 410, hourly: 180, km: 5 },
+  { name: NM('Mercedes Sprinter VIP 8 seats', 'Mercedes Sprinter VIP 8 places', 'Mercedes Sprinter VIP 8 Plätze', 'Mercedes Sprinter VIP 8 plazas'), img: '/vehicles/mercedes-sprinter.png', pax: 8, bags: 8, airport: 400, city: 200, hourly: 180, km: 5 },
   { name: NM('Mercedes Sprinter 15 seats', 'Mercedes Sprinter 15 places', 'Mercedes Sprinter 15 Plätze', 'Mercedes Sprinter 15 plazas'), img: '/vehicles/mercedes-sprinter-15.png', pax: 15, bags: 15, airport: SPRINTER15.airport, city: SPRINTER15.city, hourly: 150, km: 5 },
   { name: NM('Mercedes Sprinter 19 seats', 'Mercedes Sprinter 19 places', 'Mercedes Sprinter 19 Plätze', 'Mercedes Sprinter 19 plazas'), img: '/vehicles/mercedes-sprinter-vip-19.png', pax: 19, bags: 19, airport: SPRINTER19.airport, city: SPRINTER19.city, hourly: 150, km: 5 },
-  { name: NM('Mercedes Tourismo 50 seats', 'Mercedes Tourismo 50 places', 'Mercedes Tourismo 50 Plätze', 'Mercedes Tourismo 50 plazas'), img: '/vehicles/mercedes-tourismo.png', pax: 50, bags: 50, airport: 650, city: 610, hourly: 200, km: 5 },
+  { name: NM('Mercedes Tourismo 50 seats', 'Mercedes Tourismo 50 places', 'Mercedes Tourismo 50 Plätze', 'Mercedes Tourismo 50 plazas'), img: '/vehicles/mercedes-tourismo.png', pax: 50, bags: 50, airport: 600, city: 200, hourly: 200, km: 5 },
 ];
 
 const NAMES = {};

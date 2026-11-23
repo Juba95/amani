@@ -41,10 +41,10 @@ const MILAN = [
   { name: NM('Range Rover', 'Range Rover'), img: '/vehicles/range-rover.png', pax: 4, bags: 3, ...R(350, 450, 250, 150, 5) },
   { name: NM('Mercedes G-Class', 'Mercedes Classe G'), img: '/vehicles/mercedes-classe-g.png', pax: 4, bags: 3, ...R(350, 450, 250, 150, 5) },
   { name: NM('Mercedes-Maybach S-Class', 'Mercedes-Maybach Classe S'), img: '/vehicles/mercedes-classe-s-maybach.png', pax: 3, bags: 2, ...R(450, 610, 250, 250, 8) },
-  { name: NM('Mercedes Sprinter VIP 8 seats', 'Mercedes Sprinter VIP 8 posti'), img: '/vehicles/mercedes-sprinter.png', pax: 8, bags: 8, ...R(450, 550, 410, 180, 5) },
-  { name: NM('Mercedes Sprinter 15 seats', 'Mercedes Sprinter 15 posti'), img: '/vehicles/mercedes-sprinter-15.png', pax: 15, bags: 15, ...R(450, 550, 410, 150, 5) },
-  { name: NM('Mercedes Sprinter 19 seats', 'Mercedes Sprinter 19 posti'), img: '/vehicles/mercedes-sprinter-vip-19.png', pax: 19, bags: 19, ...R(450, 550, 410, 150, 5) },
-  { name: NM('Mercedes Tourismo 50 seats', 'Mercedes Tourismo 50 posti'), img: '/vehicles/mercedes-tourismo.png', pax: 50, bags: 50, ...R(650, 750, 610, 200, 5) },
+  { name: NM('Mercedes Sprinter VIP 8 seats', 'Mercedes Sprinter VIP 8 posti'), img: '/vehicles/mercedes-sprinter.png', pax: 8, bags: 8, ...R(450, 550, 200, 180, 5) },
+  { name: NM('Mercedes Sprinter 15 seats', 'Mercedes Sprinter 15 posti'), img: '/vehicles/mercedes-sprinter-15.png', pax: 15, bags: 15, ...R(450, 550, 200, 150, 5) },
+  { name: NM('Mercedes Sprinter 19 seats', 'Mercedes Sprinter 19 posti'), img: '/vehicles/mercedes-sprinter-vip-19.png', pax: 19, bags: 19, ...R(450, 550, 200, 150, 5) },
+  { name: NM('Mercedes Tourismo 50 seats', 'Mercedes Tourismo 50 posti'), img: '/vehicles/mercedes-tourismo.png', pax: 50, bags: 50, ...R(650, 750, 200, 200, 5) },
 ];
 
 const L = {
