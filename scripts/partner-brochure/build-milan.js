@@ -154,7 +154,7 @@ function html(l) {
     <h2>${t.termsTitle}</h2>
     <div class="terms">${t.terms.map(([h, d]) => `<div><b>${h}</b>${d}</div>`).join('')}</div>
     <div class="contact"><div><h3>Lounes Amani</h3><div style="font-size:9pt;color:#c9b27c">${t.role}</div></div>
-      <div class="r">+33 6 87 16 97 47 · WhatsApp<br>lounes@amanilimousines.com<br>www.amani-limousines.com</div></div>
+      <div class="r">+33 6 87 16 97 47 · WhatsApp<br>contact@amani-limousines.com<br>www.amani-limousines.com</div></div>
     ${foot(3)}
   </section></body></html>`;
 }
